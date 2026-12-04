@@ -1,5 +1,5 @@
 {
- "version": "1.2.0",
+ "version": "1.2.1",
  "installer": "https://raw.githubusercontent.com/drackotkiller-hash/plantilla/main/Planilla-Setup.exe",
- "notes": "Correo y Google Drive sin depender de Claude, tablas reales y minigráficos al guardar en Excel."
+ "notes": "Enviar por Gmail abre el borrador listo (destinatario, asunto, mensaje y la tabla)."
 }
