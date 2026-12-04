@@ -1,5 +1,5 @@
 {
- "version": "1.2.2",
+ "version": "1.2.3",
  "installer": "https://raw.githubusercontent.com/drackotkiller-hash/plantilla/main/Planilla-Setup.exe",
  "notes": "El botón Abrir en Gmail ahora abre el borrador al primer toque."
 }
