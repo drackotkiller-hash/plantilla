@@ -1,5 +1,5 @@
 {
- "version": "1.2.1",
+ "version": "1.2.2",
  "installer": "https://raw.githubusercontent.com/drackotkiller-hash/plantilla/main/Planilla-Setup.exe",
- "notes": "Enviar por Gmail abre el borrador listo (destinatario, asunto, mensaje y la tabla)."
+ "notes": "El botón Abrir en Gmail ahora abre el borrador al primer toque."
 }
