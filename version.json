@@ -1,5 +1,5 @@
 {
- "version": "1.2.3",
+ "version": "1.2.4",
  "installer": "https://raw.githubusercontent.com/drackotkiller-hash/plantilla/main/Planilla-Setup.exe",
- "notes": "Correo más simple: se quitaron Adjuntar PDF y Compartir de Windows."
+ "notes": "Ahora puedes mover celdas arrastrando el borde de la selección (Ctrl para copiar)."
 }
