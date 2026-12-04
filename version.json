@@ -1,5 +1,5 @@
 {
- "version": "1.2.5",
+ "version": "1.2.6",
  "installer": "https://raw.githubusercontent.com/drackotkiller-hash/plantilla/main/Planilla-Setup.exe",
- "notes": "Al elegir una celda con fórmula se destacan con colores las celdas que usa."
+ "notes": "Montos de Excel ya no aparecen como fechas, anchos de columna como en Excel, el texto se extiende a celdas vacías y clic en columna selecciona solo esa columna."
 }
