@@ -1,5 +1,5 @@
 {
- "version": "1.2.4",
+ "version": "1.2.5",
  "installer": "https://raw.githubusercontent.com/drackotkiller-hash/plantilla/main/Planilla-Setup.exe",
- "notes": "Ahora puedes mover celdas arrastrando el borde de la selección (Ctrl para copiar)."
+ "notes": "Al elegir una celda con fórmula se destacan con colores las celdas que usa."
 }
