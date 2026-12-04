@@ -1,5 +1,5 @@
 {
- "version": "1.2.6",
+ "version": "1.2.7",
  "installer": "https://raw.githubusercontent.com/drackotkiller-hash/plantilla/main/Planilla-Setup.exe",
- "notes": "Montos de Excel ya no aparecen como fechas, anchos de columna como en Excel, el texto se extiende a celdas vacías y clic en columna selecciona solo esa columna."
+ "notes": "Panel de tabla dinámica ordenado: ahora se ven todos los campos y áreas."
 }
