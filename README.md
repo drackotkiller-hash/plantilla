@@ -4,8 +4,8 @@ Hoja de cálculo para Windows, compatible con Excel (.xlsx).
 
 ## Descargar
 
-Descarga **Planilla-Setup.exe** desde la [última versión](https://github.com/drackotkiller-hash/plantilla/releases/latest) y ábrelo.
-No necesita permisos de administrador. También está **Planilla.rar** con el instalador y una versión portable.
+Descarga **[Planilla-Setup.exe](https://github.com/drackotkiller-hash/plantilla/raw/main/Planilla-Setup.exe)** y ábrelo.
+No necesita permisos de administrador. También está **[Planilla.rar](https://github.com/drackotkiller-hash/plantilla/raw/main/Planilla.rar)** con el instalador y una versión portable.
 
 La primera vez Windows puede mostrar "Windows protegió su PC" porque el programa no está firmado:
 toca **Más información → Ejecutar de todas formas**.
@@ -19,3 +19,7 @@ toca **Más información → Ejecutar de todas formas**.
 - Se actualiza sola: cuando hay una versión nueva, muestra un aviso con el botón **Actualizar ahora**.
 
 Requisitos: Windows 10 u 11 (64 bits) con Microsoft Edge o Google Chrome.
+
+## Publicar una versión nueva
+
+Subir el nuevo `Planilla-Setup.exe` y cambiar `version` (y `notes`) en `version.json`. Las copias instaladas mostrarán el aviso de actualización.

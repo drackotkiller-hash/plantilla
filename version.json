@@ -1,0 +1,5 @@
+{
+ "version": "1.1.0",
+ "installer": "https://raw.githubusercontent.com/drackotkiller-hash/plantilla/main/Planilla-Setup.exe",
+ "notes": "Hojas de 65.536 filas, gráficos y tablas dinámicas reales en Excel, formato condicional, validación, filtros e impresión al guardar .xlsx, pegar imágenes y más."
+}
